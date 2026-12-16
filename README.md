@@ -1,16 +1,18 @@
-## Hi there 👋
+# Kayky Rocha
 
-<!--
-**kayky-rocha/kayky-rocha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Sistemas de Informação na UFVJM, em Diamantina-MG.
+Busco estágio em Desenvolvimento de Software e Dados.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Java · Python · JavaScript · C++ · SQL · HTML · CSS · Git · Maven
+
+## Projetos
+
+[Sistema de Gerenciamento de Academia](https://github.com/kayky-rocha/projetoo-poo): Java, POO, Maven e persistência em JSON.
+
+## Contato
+
+LinkedIn: https://www.linkedin.com/in/kayky-fr-rocha
+
+E-mail: kayky.f@gmail.com
